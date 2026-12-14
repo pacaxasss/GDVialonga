@@ -613,6 +613,11 @@ body.modal-open { overflow: hidden; }
   .news-card-summary { font-size: .7rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; }
   .news-card-footer { margin-top: .6rem; }
   .news-read-more { font-size: .66rem; }
+  .match-strip-inner { grid-template-columns: minmax(0, 1fr); }
+  .match-strip-section { min-width: 0; padding: 1rem .75rem; }
+  .match-strip-teams { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: .5rem; }
+  .match-strip-team { font-size: .76rem; overflow-wrap: anywhere; }
+  .match-strip-score { font-size: 2rem; }
   .store-filter-section { padding: .9rem 0; }
   .store-filter-bar { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; padding-bottom: .25rem; }
   .store-filter-bar::-webkit-scrollbar { display: none; }
