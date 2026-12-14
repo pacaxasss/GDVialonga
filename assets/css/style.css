@@ -608,6 +608,11 @@ body.modal-open { overflow: hidden; }
   .club-number-item { flex: 1 1 100%; border-right: none; border-bottom: 1px solid var(--gray-200); }
 }
 @media (max-width: 600px) {
+  .club-numbers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .club-number-item { flex: initial; padding: 1.15rem .5rem; border-right: 1px solid var(--gray-200); border-bottom: 1px solid var(--gray-200); }
+  .club-number-item:nth-child(even) { border-right: none; }
+  .club-number-item:nth-last-child(-n + 2) { border-bottom: none; }
+  .club-number-val { font-size: clamp(1.7rem, 8vw, 2.4rem); }
   .home-store-section { padding: 2.5rem 0; }
   .home-store-heading { align-items: flex-start; gap: .85rem; margin-bottom: 1.25rem; }
   .home-store-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
