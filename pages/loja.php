@@ -52,22 +52,22 @@ require_once dirname(__DIR__) . '/includes/header.php';
 </section>
 
 <!-- Partner Notice Banner -->
-<section style="background:var(--gray-900);border-bottom:1px solid rgba(255,255,255,.08);padding:1.1rem 0;color:#fff">
-    <div class="container" style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem">
-        <div style="display:flex;align-items:center;gap:.85rem">
-            <span style="background:var(--gdv-red);color:#fff;font-family:var(--font-display);font-size:.65rem;font-weight:800;letter-spacing:.08em;padding:.25rem .55rem;border-radius:4px;text-transform:uppercase">Parceiro Oficial</span>
-            <span style="font-size:.85rem;color:rgba(255,255,255,.8)">Produção &amp; Encomendas geridas através da plataforma oficial <strong>SAK Project</strong></span>
+<section class="store-partner-banner">
+    <div class="container store-partner-inner">
+        <div class="store-partner-copy">
+            <span class="store-partner-label">Parceiro Oficial</span>
+            <span class="store-partner-description">Produção &amp; Encomendas geridas através da plataforma oficial <strong>SAK Project</strong></span>
         </div>
-        <a href="https://sakproject.com/product-tag/gdvialonga/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white" style="font-size:.78rem;padding:.4rem .9rem;border-color:rgba(255,255,255,.3)">
+        <a href="https://sakproject.com/product-tag/gdvialonga/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white store-partner-link">
             Ver Catálogo na SAK Project &nearr;
         </a>
     </div>
 </section>
 
 <!-- Filter Navigation -->
-<section class="section section-white" style="padding:1.5rem 0">
+<section class="section section-white store-filter-section">
     <div class="container">
-        <div class="filter-bar" style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
+        <div class="filter-bar store-filter-bar">
             <?php foreach ($categories as $catKey => $catLabel): ?>
             <a href="<?= $catKey === 'all' ? url('loja') : url('loja?cat=' . urlencode($catKey)) ?>"
                class="filter-btn <?= $activeCat===$catKey ? 'active' : '' ?>">
@@ -81,16 +81,16 @@ require_once dirname(__DIR__) . '/includes/header.php';
 <!-- Product Grid Section -->
 <section class="section section-gray">
     <div class="container">
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem;flex-wrap:wrap;gap:1rem">
+        <div class="store-heading-row">
             <div>
-                <h2 style="font-family:var(--font-display);font-weight:900;font-size:1.4rem;color:var(--gray-900)">
+                <h2 class="store-heading">
                     <?= htmlspecialchars($categories[$activeCat]) ?>
                 </h2>
-                <p style="font-size:.85rem;color:var(--gray-500);margin-top:.2rem">
+                <p class="store-count">
                     <?= count($filteredProducts) ?> artigo(s) disponível(eis) para encomenda online
                 </p>
             </div>
-            <div style="font-size:.8rem;color:var(--gray-500)">
+            <div class="store-delivery">
                 Entregas ao domicílio ou levantamento de encomendas
             </div>
         </div>
@@ -101,42 +101,40 @@ require_once dirname(__DIR__) . '/includes/header.php';
             <a href="<?= url('loja') ?>" class="btn btn-primary" style="margin-top:1rem">Ver Todos os Produtos</a>
         </div>
         <?php else: ?>
-        <div class="store-grid" style="display:grid;grid-template-columns:repeat(auto-fill, minmax(260px, 1fr));gap:1.75rem">
+        <div class="store-grid">
             <?php foreach ($filteredProducts as $item): 
                 $imgSrc = !empty($item['local_image']) ? url($item['local_image']) : $item['image'];
             ?>
-            <div class="store-card" style="background:#fff;border-radius:var(--radius-md);border:1px solid var(--gray-200);overflow:hidden;display:flex;flex-direction:column;transition:var(--transition);box-shadow:var(--shadow-sm)">
-                <div style="position:relative;background:#f8fafc;padding:1.5rem;display:flex;align-items:center;justify-content:center;aspect-ratio:1/1;overflow:hidden">
-                    <img src="<?= htmlspecialchars($imgSrc) ?>" 
+            <div class="store-card">
+                <div class="store-card-image">
+                    <img src="<?= htmlspecialchars($imgSrc) ?>"
                          alt="<?= htmlspecialchars($item['title']) ?>"
-                         loading="lazy"
-                         style="max-width:100%;max-height:100%;object-fit:contain;transition:transform .3s ease">
+                         loading="lazy">
                     <?php if (stripos($item['title'], '75 Anos') !== false): ?>
-                    <span style="position:absolute;top:.75rem;left:.75rem;background:#ffd166;color:#1e293b;font-family:var(--font-display);font-size:.62rem;font-weight:800;padding:.2rem .45rem;border-radius:3px;text-transform:uppercase">
+                    <span class="store-badge store-badge-special">
                         Edição Especial
                     </span>
                     <?php elseif (stripos($item['title'], '26/27') !== false): ?>
-                    <span style="position:absolute;top:.75rem;left:.75rem;background:var(--gdv-blue);color:#fff;font-family:var(--font-display);font-size:.62rem;font-weight:800;padding:.2rem .45rem;border-radius:3px;text-transform:uppercase">
+                    <span class="store-badge store-badge-season">
                         Época 2026/27
                     </span>
                     <?php endif; ?>
                 </div>
-                <div style="padding:1.25rem;display:flex;flex-direction:column;flex-grow:1;justify-content:space-between">
+                <div class="store-card-content">
                     <div>
-                        <span style="font-size:.7rem;text-transform:uppercase;letter-spacing:.05em;color:var(--gray-400);font-weight:700">SAK x GD Vialonga</span>
-                        <h3 style="font-family:var(--font-display);font-size:.95rem;font-weight:700;color:var(--gray-900);line-height:1.35;margin-top:.25rem;margin-bottom:.5rem">
+                        <span class="store-card-vendor">SAK x GD Vialonga</span>
+                        <h3 class="store-card-title">
                             <?= htmlspecialchars($item['title']) ?>
                         </h3>
                     </div>
-                    <div style="margin-top:1rem;display:flex;align-items:center;justify-content:space-between;padding-top:.85rem;border-top:1px solid var(--gray-100)">
-                        <span style="font-family:var(--font-display);font-size:1.15rem;font-weight:900;color:var(--gdv-blue-darker)">
+                    <div class="store-card-footer">
+                        <span class="store-price">
                             <?= htmlspecialchars($item['price']) ?>
                         </span>
                         <a href="<?= htmlspecialchars($item['url']) ?>" 
                            target="_blank" 
                            rel="noopener noreferrer" 
-                           class="btn btn-primary" 
-                           style="font-size:.75rem;padding:.45rem .85rem;display:inline-flex;align-items:center;gap:.35rem">
+                           class="btn btn-primary store-buy-btn">
                             <span>Comprar</span>
                             <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
                         </a>
@@ -148,21 +146,21 @@ require_once dirname(__DIR__) . '/includes/header.php';
         <?php endif; ?>
 
         <!-- Information / FAQ Strip -->
-        <div style="margin-top:3.5rem;background:#fff;border-radius:var(--radius-lg);padding:2.5rem;border:1px solid var(--gray-200);display:grid;grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));gap:2.5rem">
+        <div class="store-info-grid">
             <div>
-                <div style="font-size:1.8rem;margin-bottom:.6rem">👕</div>
-                <h4 style="font-family:var(--font-display);font-weight:800;font-size:1rem;color:var(--gray-900);margin-bottom:.35rem">Personalização de Camisolas</h4>
-                <p style="font-size:.82rem;color:var(--gray-500);line-height:1.6">Na página de encomenda da SAK Project podes escolher o tamanho e personalizar o equipamento oficial com número e nome à escolha.</p>
+                <div class="store-info-icon">👕</div>
+                <h4 class="store-info-title">Personalização de Camisolas</h4>
+                <p class="store-info-text">Na página de encomenda da SAK Project podes escolher o tamanho e personalizar o equipamento oficial com número e nome à escolha.</p>
             </div>
             <div>
-                <div style="font-size:1.8rem;margin-bottom:.6rem">🚚</div>
-                <h4 style="font-family:var(--font-display);font-weight:800;font-size:1rem;color:var(--gray-900);margin-bottom:.35rem">Envio &amp; Levantamento</h4>
-                <p style="font-size:.82rem;color:var(--gray-500);line-height:1.6">As encomendas são enviadas por transportadora diretamente para a tua morada, com tracking e suporte da equipa da SAK Project.</p>
+                <div class="store-info-icon">🚚</div>
+                <h4 class="store-info-title">Envio &amp; Levantamento</h4>
+                <p class="store-info-text">As encomendas são enviadas por transportadora diretamente para a tua morada, com tracking e suporte da equipa da SAK Project.</p>
             </div>
             <div>
-                <div style="font-size:1.8rem;margin-bottom:.6rem">🛡️</div>
-                <h4 style="font-family:var(--font-display);font-weight:800;font-size:1rem;color:var(--gray-900);margin-bottom:.35rem">Material Oficial Licenciado</h4>
-                <p style="font-size:.82rem;color:var(--gray-500);line-height:1.6">Todos os artigos são desenvolvidos com tecnologia têxtil de alto rendimento, respirabilidade e resistência homologada pelo clube.</p>
+                <div class="store-info-icon">🛡️</div>
+                <h4 class="store-info-title">Material Oficial Licenciado</h4>
+                <p class="store-info-text">Todos os artigos são desenvolvidos com tecnologia têxtil de alto rendimento, respirabilidade e resistência homologada pelo clube.</p>
             </div>
         </div>
     </div>
