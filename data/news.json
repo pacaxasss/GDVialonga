@@ -1,0 +1,94 @@
+[
+    {
+        "id": 1,
+        "slug": "vitoria-importantissima-em-loures",
+        "title": "Que jogo! GDV vence em Loures e sobe ao 3.º lugar",
+        "summary": "Os rapazes foram a Loures e trouxeram os três pontos para casa. 2-1, com um golo do Jordan a dez minutos do fim que fez a bancada dos nossos explodir.",
+        "content": "<p>Admitimos: estávamos nervosos ao intervalo. O Sporting de Loures B empatou nos últimos cinco minutos da primeira parte e parecia que íamos para a segunda metade sem vantagem. Mas estes rapazes não se deixaram abater.<\/p><p>O <strong>Fábio Tavares<\/strong> tinha aberto o marcador logo aos 23 minutos, de cabeça, num daqueles cruzamentos milimétricos do Renato que a gente já sabe que vai sair golo quando ele pega na bola pelo lado direito.<\/p><p>Empatou o Loures antes do intervalo, sim. Mas na segunda parte a equipa reorganizou-se, ganhou confiança e, aos 74 minutos, o <strong>Jordan Mendes<\/strong> recebeu a bola de costas para a baliza, rodou e rematou de primeira. Não havia guarda-redes que fosse lá buscar.<\/p><p>O apito final soou com muita gente do nosso lado a festejar como se tivéssemos ganho um campeonato. É que este triunfo coloca-nos no 3.º lugar e a seis pontos do líder. O caminho é longo, mas a crença é grande.<\/p><p><em>Próximo jogo em casa, no dia 4 de outubro. Apareçam!<\/em><\/p>",
+        "cover_image": "assets\/images\/jogo-em-campo.jpg",
+        "category": "seniores",
+        "tags": [
+            "Seniores",
+            "Vitória",
+            "AF Lisboa"
+        ],
+        "published_at": "2026-09-27",
+        "author": "Rui Correia"
+    },
+    {
+        "id": 2,
+        "slug": "inscricoes-abertas-formacao-2026-27",
+        "title": "Inscrições abertas! Tragam os vossos filhos para o GDV",
+        "summary": "A época 2026\/27 arrancou e há vagas em todos os escalões. Não precisa de experiência, não precisa de equipamento — só precisa de aparecer.",
+        "content": "<p>Todos os anos, lá por setembro, a Secretaria começa a receber os primeiros pedidos. Pais que viram o filho a jogar na rua. Mães que querem que os filhos saíam do telemoóvel. Avós que ainda se lembram de ter jogado aqui há 40 anos. Para todos eles, a resposta é sempre a mesma: <strong>é bem-vindo.<\/strong><\/p><p>Para a época 2026\/27 estão abertas vagas nos escalões de <strong>Sub-7 (Petizes) até Sub-19 (Juniores)<\/strong>. Não é preciso ter experiência anterior. Não é preciso chegar com equipamento. Só é preciso aparecer.<\/p><p>Para saber mais, passe pela Secretaria nas noites de semana a partir das 18h, ou envie um email para formacao@gdvialonga.pt. A nossa coordenadora de formação, a <strong>Sra. Rita<\/strong>, responde sempre.<\/p>",
+        "cover_image": "assets\/images\/campo-treino-formacao.jpg",
+        "category": "formacao",
+        "tags": [
+            "Formação",
+            "Inscrições"
+        ],
+        "published_at": "2026-09-20",
+        "author": "Secretaria GDV"
+    },
+    {
+        "id": 3,
+        "slug": "aniversario-clube",
+        "title": "Mais de 70 anos de história. Obrigado, Vialonga.",
+        "summary": "Celebrámos o aniversário do GDV, fundado a 30 de junho de 1952 com génese no Grupo Desportivo da Casa do Povo de Vialonga. Uma história de união, trabalho e orgulho na nossa terra.",
+        "content": "<p>Há uma fotografia dos anos 70 que está pendurada no corredor da sede. Onze rapazes com camisolas azuis e brancas, alguns descalços, num campo que hoje já deu lugar ao moderno complexo desportivo. Não se conhecem os nomes de todos, mas sabe-se que estavam ali por amor à bola e a Vialonga.<\/p><p>A <strong>30 de junho de 1952<\/strong>, com génese no <strong>Grupo Desportivo da Casa do Povo de Vialonga<\/strong>, nasceu o clube que hoje une gerações da nossa vila e do concelho de Vila Franca de Xira.<\/p><p>Esteve presente o <strong>Arlindo Graça<\/strong>, 81 anos, um dos jogadores mais antigos que ainda frequenta a sede regularmente. «Isto é a minha segunda casa desde os 16 anos», disse ele, sem grande cerimónia.<\/p>",
+        "cover_image": "assets\/images\/estadio-bancada-adeptos.jpg",
+        "category": "clube",
+        "tags": [
+            "Clube",
+            "Aniversário",
+            "História"
+        ],
+        "published_at": "2026-06-30",
+        "author": "Redação GDV"
+    },
+    {
+        "id": 4,
+        "slug": "sub19-empate-alverca",
+        "title": "Juniores empatan em casa do Alverca B — e mereciam ter ganho",
+        "summary": "O Diogo marcou um golo bonito, a equipa teve duas ocasiões claras para fechar o jogo e no fim fez-se o 1-1. Frustrante, mas honesto.",
+        "content": "<p>Quem estava às 10 da manhã no campo a assistir ao jogo dos Sub-19 sabe como foi. A equipa entrou bem, jogou com coragem e o golo do <strong>Diogo Pinto<\/strong> aos 31 minutos foi bonito de se ver — uma combinação com o Afonso Costa que acabou num remate colocado ao ângulo.<\/p><p>O Alverca B empatou depois de uma bola parada. E depois disso, tivemos duas situações em que o guarda-redes deles foi decisivo. Frustrante, mas é isso mesmo que os faz crescer.<\/p>",
+        "cover_image": "assets\/images\/entrada-em-campo.jpg",
+        "category": "formacao",
+        "tags": [
+            "Sub-19",
+            "Juniores"
+        ],
+        "published_at": "2026-09-22",
+        "author": "Redação GDV"
+    },
+    {
+        "id": 5,
+        "slug": "feira-vialonga-presenca-gdv",
+        "title": "Feira de Vialonga: uma tarde bem passada",
+        "summary": "Montámos a nossa bancada na Feira Anual e não parámos de falar. Famílias, miúdos curiosos, antigos sócios — foi um bom dia.",
+        "content": "<p>A ideia era simples: montar uma mesa, pôr uns panfletos sobre a formação, e ver o que acontecia. O que aconteceu foi que passámos a tarde inteira a falar com pessoas. Vieram pais com filhos de 6 e 7 anos, veio um senhor de 70 e tal anos que jogou no GDV nos anos 80.<\/p><p>Registamos mais de trinta contactos de famílias interessadas na formação. Não está mau para uma tarde de fair.<\/p>",
+        "cover_image": "assets\/images\/estadio-complexo-noite.jpg",
+        "category": "regiao",
+        "tags": [
+            "Vialonga",
+            "Comunidade"
+        ],
+        "published_at": "2026-09-10",
+        "author": "Rui Correia"
+    },
+    {
+        "id": 6,
+        "slug": "comunicado-assembleia-geral-outubro",
+        "title": "Assembleia Geral Ordinária — 15 de outubro, 19h",
+        "summary": "Convocamos todos os sócios para a Assembleia Geral do dia 15 de outubro. A presença é importante.",
+        "content": "<p>A Mesa da Assembleia Geral convoca todos os associados do <strong>Grupo Desportivo de Vialonga<\/strong> para a <strong>Assembleia Geral Ordinária<\/strong>, a realizar no dia <strong>15 de outubro de 2026, às 19h00<\/strong>, na sala de reuniões da sede do clube.<\/p><p>Pede-se a todos os sócios que se esforcem por estar presentes. As decisões que aqui se tomam são as que moldam o rumo do clube para a época.<\/p>",
+        "cover_image": "assets\/images\/hero_stadium.png",
+        "category": "comunicado",
+        "tags": [
+            "Comunicado",
+            "Direção"
+        ],
+        "published_at": "2026-09-05",
+        "author": "Mesa da AG"
+    }
+]
